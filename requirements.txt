@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+redis
+pydantic-settings
+python-dotenv
+pytest
+requests
